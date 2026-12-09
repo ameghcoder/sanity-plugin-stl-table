@@ -32,7 +32,7 @@ yarn add sanity-plugin-stl-table
 pnpm add sanity-plugin-stl-table
 ```
 
-> **Note**: This plugin requires `react` >= 18 and `sanity` >= 3.0.0 (Supports Sanity v3, v4, and v5).
+> **Note**: This plugin requires `react` >= 18 and `sanity` v5, v6.27+ or v7 (Supports Sanity v5, v6, and v7).
 
 ### 2. Setup Table Render Components (Required for Studio Preview)
 
